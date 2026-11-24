@@ -72,17 +72,6 @@ python3 -m venv .venv
 
 샘플 명령은 .env를 읽고 현재 시점의 근거와 아침 형식 미리보기/당일 마감 샘플을 생성합니다. Discord 발송·주문 호출은 없습니다. 실제 아침이 아닌 시점의 미리보기는 운영 가설에 포함하지 않습니다. 과거 오전을 재현하려고 오후 정보를 주입하지 않습니다. 샘플과 증거 JSON은 Git에 포함하지 않습니다.
 
-Windows 미니PC 설치
-PowerShell에서 다음 명령을 실행합니다. 예약 작업 권한이 부족하면 현재 사용자의 시작프로그램으로 자동 등록합니다.
-
-powershell -NoProfile -ExecutionPolicy Bypass -File .\install_windows.ps1
-해제:
-
-powershell -NoProfile -ExecutionPolicy Bypass -File .\install_windows.ps1 -Uninstall
-테스트
-.venv/bin/python -m unittest discover -s tests -v
-보안
-Discord 토큰, Alpaca 키, 향후 KRX·OpenDART 키는 .env에만 보관합니다. 실제 인증정보나 데이터베이스는 GitHub에 올리지 않습니다.
 
 
 ~~ 소스의 출처는 아래 깃허브 ~~
